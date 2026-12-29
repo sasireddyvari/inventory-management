@@ -2,11 +2,10 @@
 
 Notebook experiments for inventory prediction using e-commerce data and tree-based regression.
 
-**Status:** ML experiment.
+## Implemented capabilities
 
-## Problem and approach
-
-Tree-based regressors capture nonlinear patterns and provide a comparison against simpler inventory estimation methods.
+- Implemented e-commerce data cleaning and tree-based regression workflows.
+- Included decision tree and random forest model comparisons.
 
 ## Architecture / workflow
 
@@ -16,9 +15,7 @@ E-commerce data → cleaning → decision tree / random forest regression → pr
 
 ## Advantages and trade-offs
 
-Tree-based regressors capture nonlinear patterns and provide a comparison against simpler inventory estimation methods.
-
-Historical filenames report model scores of 90 and 93.4 percent.
+Tree-based models capture nonlinear relationships in inventory data.
 
 ## Repository structure
 
