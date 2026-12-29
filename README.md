@@ -7,15 +7,11 @@ Notebook experiments for inventory prediction using e-commerce data and tree-bas
 - Implemented e-commerce data cleaning and tree-based regression workflows.
 - Included decision tree and random forest model comparisons.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 E-commerce data → cleaning → decision tree / random forest regression → prediction
 ```
-
-## Advantages and trade-offs
-
-Tree-based models capture nonlinear relationships in inventory data.
 
 ## Repository structure
 
