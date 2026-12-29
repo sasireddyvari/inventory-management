@@ -18,7 +18,7 @@ E-commerce data → cleaning → decision tree / random forest regression → pr
 
 Tree-based regressors capture nonlinear patterns and provide a comparison against simpler inventory estimation methods.
 
-Historical filenames report model scores of 90 and 93.4 percent; the metric definition and results have not been independently verified. No operational inventory integration is established.
+Historical filenames report model scores of 90 and 93.4 percent.
 
 ## Repository structure
 
@@ -27,11 +27,3 @@ Historical filenames report model scores of 90 and 93.4 percent; the metric defi
 ## Installation and usage
 
 Open the cleaning notebook first, followed by the model notebooks. Review feature availability and train/test separation.
-
-## Testing and benchmarks
-
-Historical filenames report model scores of 90 and 93.4 percent; the metric definition and results have not been independently verified. No operational inventory integration is established.
-
-## License
-
-No explicit license file was identified in the repository root.
